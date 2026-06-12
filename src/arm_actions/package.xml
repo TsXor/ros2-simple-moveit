@@ -2,13 +2,14 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>arm_actions</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="tsxor@todo.todo">tsxor</maintainer>
-  <license>TODO: License declaration</license>
+  <version>0.0.1</version>
+  <description>Move it, move the arms.</description>
+  <maintainer email="zhang050525@outlook.com">tsxor</maintainer>
+  <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>moveit_ros_planning_interface</depend>
   <depend>moveit_task_constructor_core</depend>
   <depend>rclcpp</depend>
 

@@ -1,0 +1,20 @@
+{
+    "terminal.integrated.defaultProfile.linux": "ros2",
+    "terminal.integrated.profiles.linux": {
+        "ros2": {
+            "path": "/bin/bash",
+            "args": ["-c", "source ${workspaceFolder}/install/setup.bash && exec bash"]
+        }
+    },
+    "python.analysis.extraPaths": [
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "${workspaceFolder}/install/lib/python3.12/site-packages",
+        "${workspaceFolder}/src/moveit2/moveit_configs_utils"
+    ],
+    "python.autoComplete.extraPaths": [
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "${workspaceFolder}/install/lib/python3.12/site-packages",
+    ],
+    "cmake.sourceDirectory": "${workspaceFolder}/src/arm_actions",
+    "ROS2.distro": "jazzy",
+}
