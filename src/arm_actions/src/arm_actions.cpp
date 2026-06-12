@@ -106,11 +106,11 @@ Task move_through_6_points(const rclcpp::Node::SharedPtr node) {
 	{
 		std::vector<Eigen::Vector3d> waypoints{
 			{0.2, 0.0, 0.0},
-			{0.2, -0.3, 0.0},
-			{0.2, 0.3, 0.0},
-			{-0.2, 0.3, 0.0},
-			{0.0, 0.3, 0.0},
-			{0.0, 0.3, 0.1},
+			{0.2, -0.1, 0.0},
+			{0.2, 0.1, -0.05},
+			{-0.2, 0.1, 0.0},
+			{0.0, 0.1, 0.05},
+			{0.0, 0.1, 0.0},
 		};
 
 		for (auto& p : waypoints) {
